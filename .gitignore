@@ -1,0 +1,42 @@
+# ==========================================
+# 🛑 SECRETS & CREDENTIALS (DO NOT COMMIT)
+# ==========================================
+.env
+credentials.json
+
+# ==========================================
+# 🐍 PYTHON / VIRTUAL ENVIRONMENTS
+# ==========================================
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ==========================================
+# 🌐 NODE.JS / REACT (BACKEND & FRONTEND)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.npm/
+
+# ==========================================
+# 📊 GENERATED DATA
+# ==========================================
+# Ignoring the raw data dump to save repo size (it is generated via script anyway)
+hotspots_data.json
+
+# ==========================================
+# 💻 OS & EDITOR FILES
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
